@@ -1,11 +1,40 @@
-# companion-module-[replace with module name]
+# companion-module-biamp-tesira
 
-See [HELP.md](./companion/HELP.md) and [LICENSE](./LICENSE)
+Companion v3 module for Biamp Tesira systems using the Tesira Text Protocol.
 
-## Getting started
+This local v3 rewrite keeps the upstream module identity while modernising the implementation around:
 
-Executing a `yarn` command should perform all necessary steps to develop the module, if it does not then follow the steps below.
+- dual Tesira telnet sessions for control and recurring GET polling
+- tracked subscriptions with automatic re-subscribe after reconnect
+- dynamic variables for subscription and polling values, including indexed array members
+- user-friendly helper actions for level, mute, presets, alias discovery, generic commands, subscriptions, and polling
+- discovered starter presets for level blocks, source routers/selectors, and meters
+- selector source-name overrides and per-output router discovery presets
+- three meter-oriented advanced feedbacks:
+  - VU meter: vertical, bottom-to-top, multi-colour
+  - Gain reduction meter: vertical, top-to-bottom, red
+  - Level meter: horizontal, left-to-right
 
-The module can be built once with `yarn build`. This should be enough to get the module to be loadable by companion.
+The subscription helper templates were built from the Biamp Tesira Text Protocol subscription matrix and cover the documented subscription-capable block and attribute pairs from the Biamp support articles.
 
-While developing the module, by using `yarn dev` the compiler will be run in watch mode to recompile the files on change.
+See [HELP.md](./companion/HELP.md) for operator-facing usage notes.
+
+## Development
+
+Install dependencies:
+
+```bash
+yarn install
+```
+
+Build once:
+
+```bash
+yarn build
+```
+
+Lint the source:
+
+```bash
+yarn lint:raw src
+```

@@ -1,6 +1,6 @@
 {
-	"name": "your-module-name",
-	"version": "0.1.0",
+	"name": "companion-module-biamp-tesira",
+	"version": "3.0.0-dev.1",
 	"main": "dist/main.js",
 	"type": "module",
 	"scripts": {
@@ -16,14 +16,15 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/bitfocus/companion-module-your-module-name.git"
+		"url": "git+https://github.com/themusicnerd/companion-module-biamp-tesira-v3.git"
 	},
 	"engines": {
 		"node": "^22.20",
 		"yarn": "^4"
 	},
 	"dependencies": {
-		"@companion-module/base": "~1.14.1"
+		"@companion-module/base": "~1.14.1",
+		"companion-module-utils": "^0.5.0"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^2.6.1",

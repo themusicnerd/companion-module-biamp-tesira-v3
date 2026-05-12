@@ -1,17 +1,33 @@
 {
 	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
-	"id": "your-module-name",
-	"name": "your-module-name",
-	"shortname": "module-shortname",
-	"description": "A short one line description of your module",
+	"id": "biamp-tesira",
+	"name": "biamp-tesira",
+	"shortname": "tesira",
+	"description": "Control and meter Biamp Tesira systems over the Tesira Text Protocol",
 	"version": "0.0.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/bitfocus/companion-module-your-module-name.git",
-	"bugs": "https://github.com/bitfocus/companion-module-your-module-name/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-biamp-tesira.git",
+	"bugs": "https://github.com/bitfocus/companion-module-biamp-tesira/issues",
 	"maintainers": [
 		{
-			"name": "Your name",
-			"email": "Your email"
+			"name": "Adrian Davis",
+			"email": "themusicnerd@gmail.com"
+		},
+		{
+			"name": "Joseph Adams",
+			"email": "josephdadams@gmail.com"
+		},
+		{
+			"name": "David Stevens",
+			"email": "teamjtf4@gmail.com"
+		},
+		{
+			"name": "Tim Terry",
+			"email": "timt@exit-the-plane.com"
+		},
+		{
+			"name": "Bjorn Peterson",
+			"email": "bjkarl@yahoo.com"
 		}
 	],
 	"runtime": {
@@ -21,7 +37,7 @@
 		"entrypoint": "../dist/main.js"
 	},
 	"legacyIds": [],
-	"manufacturer": "Your company",
-	"products": ["Your product"],
-	"keywords": []
+	"manufacturer": "Biamp",
+	"products": ["Tesira", "Tesira Server", "Tesira Forte", "Tesira Forte X", "Tesira Volta"],
+	"keywords": ["audio", "tesira", "dsp", "metering", "subscriptions"]
 }
